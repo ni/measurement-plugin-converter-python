@@ -2,5 +2,8 @@
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
     "extends": [
         "local>ni/python-renovate-config:recommended"
-    ]
+    ],
+    // ni-measurement-plugin-ui-creator is not published to PyPI, so Renovate fails to look it up.
+    // Remove this when the package is published to PyPI.
+    "ignoreDeps": ["ni-measurement-plugin-ui-creator"]
 }
